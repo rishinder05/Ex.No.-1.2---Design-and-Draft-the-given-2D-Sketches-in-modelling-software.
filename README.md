@@ -30,7 +30,8 @@
 
  <img width="1128" height="707" alt="image" src="https://github.com/user-attachments/assets/12163f5e-700b-4a27-b901-13a6cb4f15f5" />
 
-<img width="1067" height="753" alt="image" src="https://github.com/user-attachments/assets/1718dfcf-dc96-4a51-bafd-6eb70c0635ee" />
+<img width="1085" height="763" alt="image" src="https://github.com/user-attachments/assets/26aa5adc-34bf-40a1-bdb0-804519baacc1" />
+
 
  
  ## RESULT
