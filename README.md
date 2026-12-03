@@ -10,33 +10,28 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
+ 1. Click Create Sketch and choose the Front Plane.
+ 2. Draw the main concentric circles (circles that share the same center).
+ 3. Draw a short line from the center line to the inner circle and use the Mirror tool to copy it.
+ 4. Trim away the unwanted sections and use the Circular Pattern tool to repeat the pattern around the center.
+ 5. Draw the outer circle and the additional concentric circle pairs, then join them with lines using Tangent constraints and Trim extra parts.
+ 6. Add another connecting circle using Tangent constraints and Trim the unneeded top pieces.
+ 7. Use the Mirror tool across the axes to create the matching symmetric sides and finish the sketch.
+ 8. Select the required sketch areas and Extrude them to make the 3D shape.
+  <img width="1030" height="585" alt="image" src="https://github.com/user-attachments/assets/ae1bd6ff-0528-442a-8ea6-ffa42b95aa3e" />
+
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ <img width="905" height="717" alt="image" src="https://github.com/user-attachments/assets/819588e7-20cd-4d61-8a44-775b38351b83" />
+
 
  ## OUTPUT
- 
+
+ <img width="1128" height="707" alt="image" src="https://github.com/user-attachments/assets/12163f5e-700b-4a27-b901-13a6cb4f15f5" />
+
+<img width="1067" height="753" alt="image" src="https://github.com/user-attachments/assets/1718dfcf-dc96-4a51-bafd-6eb70c0635ee" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
